@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Admission Form</title>
+    <link rel="stylesheet" href="from.css">
+</head>
+
+<body>
+
+    <div class="top-heading">Admission Form</div>
+
+    <div class="container">
+
+        <div class="left-img">
+            <img src="Gemini_Generated_Image_543huw543huw543h.png" alt="students">
+        </div>
+
+        <div class="form-section">
+
+            <div class="form-header">
+                <span>ADMISSION FORM</span>
+                <span>AKTU CODE - 383</span>
+            </div>
+
+            <form>
+
+                <!-- Course -->
+                <div class="form-group">
+                    <label>Select Course*</label>
+                    <select id="course" onchange="updateBranch()">
+                        <option value="">Select</option>
+                        <option value="btech">B.Tech</option>
+                        <option value="mba">MBA</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>Select Branch*</label>
+                    <select id="branch">
+                        <option value="">Select</option>
+                    </select>
+                </div>
+
+
+                <h3>Basic Information</h3>
+
+                <div class="form-group">
+                    <label>Name*</label>
+                    <input type="text">
+                </div>
+
+                <div class="form-group">
+                    <label>Father's Name*</label>
+                    <input type="text">
+                </div>
+
+                <div class="form-group">
+                    <label>Father's Occupation</label>
+                    <input type="text">
+                </div>
+
+                <div class="form-group">
+                    <label>Gender*</label>
+                    <select>
+                        <option>Select</option>
+                        <option>Male</option>
+                        <option>Female</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>Category*</label>
+                    <select>
+                        <option>Select</option>
+                        <option>OBC</option>
+                        <option>General</option>
+                        <option>SC/ST</option>
+                    </select>
+                </div>
+
+                <h3>Contact Information</h3>
+
+                <div class="form-group">
+                    <label>Postal Address*</label>
+                    <input type="text">
+                </div>
+
+                <div class="form-group">
+                    <label>Contact Number*</label>
+                    <input type="text">
+                </div>
+
+                <div class="form-group">
+                    <label>Email*</label>
+                    <input type="email">
+                </div>
+
+                <h3>Entrance Information</h3>
+
+                <div class="form-group">
+                    <label>GBTU Entrance Roll No</label>
+                    <input type="text">
+                </div>
+
+                <div class="form-group">
+                    <label>GBTU Rank</label>
+                    <input type="text">
+                </div>
+
+                <div class="form-group">
+                    <label>AIEEE Entrance Roll No</label>
+                    <input type="text">
+                </div>
+
+                <div class="form-group">
+                    <label>AIEEE Rank</label>
+                    <input type="text">
+                </div>
+
+                <div class="form-group">
+                    <label>Scores (Optional)</label>
+                    <input type="text">
+                </div>
+
+                <h3>Academic Qualification</h3>
+
+                <table class="qualification-table">
+                    <tr>
+                        <th>Course</th>
+                        <th>Board / University</th>
+                        <th>Year</th>
+                        <th>Stream</th>
+                        <th>%</th>
+                    </tr>
+                    <tr>
+                        <td>High School*</td>
+                        <td><input type="text"></td>
+                        <td><input type="text"></td>
+                        <td><input type="text"></td>
+                        <td><input type="text"></td>
+                    </tr>
+                    <tr>
+                        <td>Intermediate*</td>
+                        <td><input type="text"></td>
+                        <td><input type="text"></td>
+                        <td><input type="text"></td>
+                        <td><input type="text"></td>
+                    </tr>
+                    <tr>
+                        <td>Graduation*</td>
+                        <td><input type="text"></td>
+                        <td><input type="text"></td>
+                        <td><input type="text"></td>
+                        <td><input type="text"></td>
+                    </tr>
+                </table>
+
+                <h3>Query</h3>
+                <textarea rows="4"></textarea>
+
+                <br><br>
+                <button type="submit">Submit</button>
+
+            </form>
+
+        </div>
+    </div>
+
+    <script>
+
+function updateBranch() {
+
+    const course = document.getElementById("course").value;
+    const branch = document.getElementById("branch");
+
+    // Clear old options
+    branch.innerHTML = '<option value="">Select</option>';
+
+    if (course === "btech") {
+
+        const btechBranches = ["CSE", "IT", "AI", "ML", "Mechanical", "Civil", "Electrical"];
+
+        btechBranches.forEach(function(item) {
+            const option = document.createElement("option");
+            option.value = item.toLowerCase();
+            option.text = item;
+            branch.appendChild(option);
+        });
+
+    } else if (course === "mba") {
+
+        const mbaBranches = ["Finance", "Marketing", "HR", "Business Analytics"];
+
+        mbaBranches.forEach(function(item) {
+            const option = document.createElement("option");
+            option.value = item.toLowerCase();
+            option.text = item;
+            branch.appendChild(option);
+        });
+
+    }
+
+}
+
+</script>
+
+
+</body>
+
+</html>

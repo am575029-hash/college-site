@@ -1,0 +1,274 @@
+* {
+  margin: 0%;
+  padding: 0;
+  box-sizing: border-box;
+  color: #ddd9d9;
+}
+html,
+body {
+  height: 100%;
+  width: 100%;
+}
+
+#main {
+  position: relative;
+  overflow: hidden;
+}
+
+#page1 {
+  height: 100vh;
+  width: 100vw;
+  background-color: #1f1f1f;
+
+  overflow: hidden;
+  overflow-x: auto;
+  position: relative;
+}
+#page1::-webkit-scrollbar {
+  display: none;
+}
+#page2::-webkit-scrollbar {
+  display: none;
+}
+#page2 {
+  height: 100vh;
+  width: 100vw;
+  background-color: rgb(34, 32, 32);
+
+  overflow: hidden;
+  overflow-x: auto;
+  position: relative;
+}
+#page2::-webkit-scrollbar {
+  display: none;
+}
+a {
+  text-decoration: none;
+}
+#var {
+  position: fixed;
+  height: 10vh;
+  width: 100%;
+  border-bottom: 2px solid goldenrod;
+  background-color: brown;
+  display: flex;
+  align-items: center;
+  z-index: 1000;
+  overflow-x: auto;
+  gap: 100px;
+
+  animation: borderColor 2s infinite alternate;
+}
+@keyframes borderColor {
+  from {
+    border-bottom-color: rgb(232, 12, 148);
+  }
+  to {
+    border-bottom-color: cyan;
+  }
+}
+
+#var::-webkit-scrollbar {
+  display: none;
+}
+#var2 img {
+  position: absolute;
+  height: 65px;
+  border-radius: 1000px;
+  top: 2.5px;
+  left: 3px;
+}
+#var1 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 70px;
+  font-size: 20px;
+}
+#var1 h4:hover {
+  text-shadow:
+    0 0 5px #729c94bb,
+    0 0 20px #00ffcc,
+    0 0 30px #00ffcc;
+}
+#chai {
+  position: relative;
+  top: 10vh;
+}
+#chai1 {
+  height: 40vh;
+  width: 1389px;
+
+  display: flex;
+  align-items: center;
+  animation: run1 0.5s linear;
+}
+@keyframes run1 {
+  from {
+    transform: translateX(30%);
+  }
+  to {
+    transform: translateX(0%);
+  }
+}
+
+#chai2 {
+  height: 50vh;
+  width: 1389px;
+
+  display: flex;
+  align-items: center;
+  animation: run2 0.5s linear;
+}
+@keyframes run2 {
+  from {
+    transform: translateX(-30%);
+  }
+  to {
+    transform: translateX(0%);
+  }
+}
+#chai3 {
+  height: 100vh;
+  width: 100%;
+  background-color: #1f1f1f;
+  display: flex;
+  align-items: center;
+  transform: translateX(30%);
+  opacity: 0;
+}
+
+#chai3.show {
+  animation: run3 0.5s linear forwards;
+}
+
+@keyframes run3 {
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+#chai1 img {
+  position: absolute;
+
+  left: 20px;
+  height: 180px;
+
+  display: flex;
+}
+#ch1 {
+  position: absolute;
+  margin-top: 100px;
+  height: 30vh;
+  width: 1209px;
+  left: 150px;
+  text-align: center;
+}
+#ch1 h1{
+border-bottom: 4px solid brown;
+}
+
+#chai2 img {
+  position: absolute;
+
+  left: 20px;
+  height: 180px;
+
+  display: flex;
+}
+#ch2 {
+  position: absolute;
+  margin-top: 2px;
+  height: 50vh;
+  width: 1209px;
+  left: 160px;
+  text-align: center;
+  font-size: 13.5px;
+}
+#ch2 h1{
+border-bottom: 4px solid brown;
+}
+#chai3 img {
+  position: absolute;
+
+  left: 20px;
+  height: 280px;
+
+  display: flex;
+}
+#ch3 {
+  position: absolute;
+  margin-top: 100px;
+  height: 95vh;
+  width: 800px;
+  left: 500px;
+  text-align: center;
+  font-size: 19.5px;
+}
+#ch3 h2{
+border-bottom: 4px solid brown;
+}
+#ch3 li {
+  font-size: 19px;
+  text-align: left;
+  margin-left: 40px;
+}
+#page3 {
+  height: 100vh;
+  width: 100vw;
+  background-color: rgb(34, 32, 32);
+
+  overflow: hidden;
+  overflow-x: auto;
+  position: relative;
+}
+#ch4 {
+  position: absolute;
+  margin-top: 70px;
+  padding-left: 20px;
+  height: 100vh;
+  width: 1389px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  font-size: 19.5px;
+  
+}
+#ch4 h1{
+  text-align: center;
+  border-bottom: 4px solid brown;
+}
+ul {
+  list-style: disc;
+  padding: 20px;
+}
+#page4 {
+  height: 50vh;
+  width: 100vw;
+  background-color: rgb(34, 32, 32);
+
+  overflow: hidden;
+  overflow-x: auto;
+  position: relative;
+}
+
+#ch5 {
+  position: absolute;
+
+  padding-left: 20px;
+  height: 100vh;
+  width: 1389px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+
+  font-size: 19.5px;
+ 
+}
+#ch4 h3{
+  color: brown;
+}
+#ch5 h3{
+  color: brown;
+}

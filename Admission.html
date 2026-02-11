@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>B.Tech Admission</title>
+    <link rel="stylesheet" href="Admission.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <div id="var">
+            <div id="var2"><img src="images (1).jpg" alt=""></div>
+
+
+            <div id="var1">
+                <h4><a href="index.html">Home</a></h4>
+                <h4><a href="about.html">About</a></h4>
+                <h4><a href="Department.html">Department</a></h4>
+                <h4 style="border-bottom: 2px solid honeydew;">Admission</h4>
+                <h4><a href="Placement.html">Placement</a></h4>
+                <h4>Activities</h4>
+                                   <h4><a href="https://rrsimt.ac.in/doc/FAQ.pdf">FAQs</a></h4>
+
+                <h4>Contact</h4>
+                <h4>Alumni</h4>
+            </div>
+        </div>
+
+        <h1 class="title">B.<span>Tech.</span></h1>
+        <hr class="red-line">
+
+        <div class="info-section">
+            <div class="image-box">
+                <img src="Gemini_Generated_Image_543huw543huw543h.png" alt="Admission">
+            </div>
+
+            <div class="text-box">
+                <p><strong>Duration :</strong> Four Years, Full Time</p>
+
+                <p><strong>Eligibility :</strong>
+                    For admission to first Year of B.Tech., candidate must have clearly passed without grace,
+                    intermediate examination of U.P. Board or 10+2 level Examination or its equivalent
+                    from any recognized Board/University securing 45% for GEN and OBC & 40% marks
+                    for SC/ST category candidates without grace in required subjects.
+                    Candidates are required to appear in Joint Entrance Examination (JEE) or
+                    Uttar Pradesh Technical Admission Counselling (UPTAC).
+                </p>
+
+                <p><strong>Lateral Entry :</strong>
+                    For admission to the Second year (lateral entry) of B.Tech., the candidate must have passed
+                    three years diploma in Engineering course; securing minimum 45% for General and OBC
+                    (40% in case of candidates belonging to SC/ST category) marks in aggregate or
+                    Three years degree and passed 12th standard with mathematics as one subject
+                    securing minimum 45% for General and OBC (40% in case of candidates belonging
+                    to SC/ST category) marks in aggregate in B.Sc.
+                </p>
+            </div>
+        </div>
+
+        <h2 class="fee-title">FEE STRUCTURE FOR B.TECH.</h2>
+
+        <table>
+            <tr>
+                <th>Year</th>
+                <th>Tution Fee</th>
+                <th>First Installment of the year<br>(At the time of admission)</th>
+                <th>Second Installment of the year<br>(Before December 2025)</th>
+            </tr>
+
+            <tr>
+                <td>First</td>
+                <td>₹ 55000</td>
+                <td>₹ 27500</td>
+                <td>₹ 27500</td>
+            </tr>
+
+            <tr>
+                <td>Second</td>
+                <td>₹ 55000</td>
+                <td>₹ 27500</td>
+                <td>₹ 27200</td>
+            </tr>
+
+            <tr>
+                <td>Third</td>
+                <td>₹ 55000</td>
+                <td>₹ 27500</td>
+                <td>₹ 27500</td>
+            </tr>
+
+            <tr>
+                <td>Fourth</td>
+                <td>₹ 55000</td>
+                <td>₹ 27500</td>
+                <td>₹ 27500</td>
+            </tr>
+        </table>
+
+        <p class="note">
+            *Enrollment & Examination fee as per AKTU Norms.
+            *Security Money, Transportation Fee, Hostel Fee & other Fee will be charged extra
+            as per Institute Norms.
+        </p>
+
+
+        <h1 class="title1">M<span>BA</span></h1>
+        <hr class="red-line">
+
+        <div class="info-section">
+            <div class="image-box">
+                <img src="Screenshot 2026-02-10 232843.png" alt="MBA">
+            </div>
+
+            <div class="text-box">
+                <p><strong>Duration :</strong> Two Years, Full Time</p>
+
+                <p><strong>Eligibility :</strong>
+                    For admission to the first year of MBA course, Candidate must have passed bachelor's
+                    degree course of minimum three years duration from any recognized university of India.
+                    The candidate must have clearly passed without grace marks with an aggregate minimum
+                    50% Marks for General & OBC and 45% for SC/ST candidates.
+                </p>
+
+                <p><strong id="ma">M.B.A. :</strong> 45 Seats</p>
+            </div>
+        </div>
+
+        <h2 class="fee-title">FEE STRUCTURE FOR MBA</h2>
+
+        <table>
+            <tr>
+                <th>Year</th>
+                <th>Tution Fee</th>
+                <th>First Installment of the year<br>(At the time of admission)</th>
+                <th>Second Installment of the year<br>(Before December 2025)</th>
+            </tr>
+
+            <tr>
+                <td>First</td>
+                <td>₹ 59700</td>
+                <td>₹ 29850</td>
+                <td>₹ 29850</td>
+            </tr>
+
+            <tr>
+                <td>Second</td>
+                <td>₹ 59700</td>
+                <td>₹ 29850</td>
+                <td>₹ 29850</td>
+            </tr>
+        </table>
+
+        <p class="note">
+            *Enrollment & Examination fee as per AKTU Norms.
+            *Security Money, Transportation Fee, Hostel Fee & other Fee will be charged extra
+            as per Institute Norms.
+        </p>
+
+
+  
+       <a  id="fro" href="from.html" target="_blank">Apply</a>
+
+
+    </div>
+<script>
+
+function updateBranch() {
+
+    const course = document.getElementById("course").value;
+    const branch = document.getElementById("branch");
+
+    // Clear old options
+    branch.innerHTML = '<option value="">Select</option>';
+
+    if (course === "btech") {
+
+        const btechBranches = ["CSE", "IT", "AI", "ML", "Mechanical", "Civil", "Electrical"];
+
+        btechBranches.forEach(function(item) {
+            const option = document.createElement("option");
+            option.value = item.toLowerCase();
+            option.text = item;
+            branch.appendChild(option);
+        });
+
+    } else if (course === "mba") {
+
+        const mbaBranches = ["Finance", "Marketing", "HR", "Business Analytics"];
+
+        mbaBranches.forEach(function(item) {
+            const option = document.createElement("option");
+            option.value = item.toLowerCase();
+            option.text = item;
+            branch.appendChild(option);
+        });
+
+    }
+
+}
+
+</script>
+
+</body>
+
+</html>

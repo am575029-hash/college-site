@@ -1,0 +1,139 @@
+* {
+  margin: 0%;
+  padding: 0;
+  box-sizing: border-box;
+  color: #ddd9d9;
+}
+html,
+body {
+  height: 100%;
+  width: 100%;
+}
+
+#main {
+  position: relative;
+  overflow: hidden;
+  
+}
+
+#page1{
+    height: 100vh;
+    width: 100%;
+    background-color: #1f1f1f;
+    overflow: hidden;
+    
+    overflow-y: auto;
+    display: flex;
+    overflow-x: auto;
+}
+#var {
+  position: fixed;
+  height: 10vh;
+  width: 100%;
+  border-bottom: 2px solid goldenrod;
+  background-color: brown;
+  display: flex;
+  align-items: center;
+  z-index: 1000;
+  overflow-x: auto;
+  gap: 100px;
+
+  animation: borderColor 2s infinite alternate;
+}
+@keyframes borderColor {
+  from {
+    border-bottom-color: rgb(232, 12, 148);
+  }
+  to {
+    border-bottom-color: cyan;
+  }
+}
+
+#var::-webkit-scrollbar {
+  display: none;
+}
+#var2 img {
+  position: absolute;
+  height: 65px;
+  border-radius: 1000px;
+  top: 2.5px;
+  left: 3px;
+}
+#var1 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 70px;
+  font-size: 20px;
+}
+#var1 h4:hover {
+  text-shadow:
+    0 0 5px #729c94bb,
+    0 0 20px #00ffcc,
+    0 0 30px #00ffcc;
+}
+a {
+  text-decoration: none;
+}
+#pc1{
+    height: 90vh;
+    margin-top: 10vh;
+    width: 694.5px;
+       
+}
+#pc2{
+    height: 90vh;
+    width: 694.5px;
+    margin-top: 10vh;
+}#page2 {
+  height: 60vh;
+  width: 100vw;
+  background-color: #1f1f1f;
+
+  overflow: hidden;
+}#car {
+  margin-top: 10px;
+
+  width: 100%;
+height: 60vh;
+  display: flex;
+  overflow-x: auto;
+  gap: 1em;
+}
+#car::-webkit-scrollbar {
+  display: none;
+}
+#group {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1em;
+  animation: spin 40s linear infinite;
+ 
+}
+#car:hover #group{
+ animation-play-state: paused;
+
+}
+#card {
+  flex: 0 0 0em;
+  height: 12em;
+  padding: 1em;
+  background-color: #1f1f1f;
+  font-size: 2em;
+  border-radius: 0.2em;
+  text-align: center;
+  align-content: center;
+}
+#card img {
+  flex: 0 0 10em;
+  height: 10em;
+}
+@keyframes spin {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-100%);
+  }
+}

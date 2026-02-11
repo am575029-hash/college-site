@@ -1,0 +1,171 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  
+}
+
+body {
+  background: #000000;
+  color: #ffffff;
+}
+a{
+    color: #ffffff;
+}
+
+.container {
+ position: relative;
+  height: 220vh;
+  width: 1375px;
+  background-color: #1f1f1f;
+  overflow: hidden;
+  overflow-x: auto;
+   scrollbar-width: none; 
+
+}.container::-webkit-scrollbar {
+  display: none;
+}
+
+#var {
+    margin: 0;
+  position: fixed;
+  height: 10vh;
+  width: 100%;
+  border-bottom: 2px solid goldenrod;
+  background-color: brown;
+  display: flex;
+  align-items: center;
+  z-index: 1000;
+  overflow-x: auto;
+  gap: 100px;
+
+  animation: borderColor 2s infinite alternate;
+}
+@keyframes borderColor {
+  from {
+    border-bottom-color: rgb(232, 12, 148);
+  }
+  to {
+    border-bottom-color: cyan;
+  }
+}
+
+#var::-webkit-scrollbar {
+  display: none;
+}
+#var2 img {
+  position: absolute;
+  height: 65px;
+  border-radius: 1000px;
+  top: 2.5px;
+  left: 3px;
+}
+#var1 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 70px;
+  font-size: 20px;
+}
+#var1 h4:hover {
+  text-shadow:
+    0 0 5px #729c94bb,
+    0 0 20px #00ffcc,
+    0 0 30px #00ffcc;
+}
+a {
+  text-decoration: none;
+}
+.title {
+position: absolute;
+top: 65px;
+  font-size: 40px;
+  font-style: italic;
+}
+.title1 {
+
+margin-top: 50px;
+  font-size: 40px;
+  font-style: italic;
+}
+
+.title span {
+  font-size: 22px;
+}
+
+.red-line {
+  border: none;
+  height: 2px;
+  background: darkred;
+  margin: 10px 0 30px;
+}
+
+.info-section {
+    margin-top: 120px;
+  display: flex;
+  gap: 30px;
+  align-items: flex-start;
+}
+
+.image-box img {
+  width: 250px;
+  border: 1px solid #ffffff;
+}
+
+.text-box p {
+  margin-bottom: 15px;
+  line-height: 1.5;
+  font-size: 14px;
+}
+
+.fee-title {
+  text-align: center;
+  margin: 40px 0 15px;
+  font-weight: bold;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+table, th, td {
+  border: 1px solid #ffffff;
+}
+
+th, td {
+  padding: 8px;
+  text-align: center;
+}
+
+th {
+  font-weight: bold;
+}
+
+.note {
+  font-size: 12px;
+  margin-top: 10px;
+}
+
+#fro{
+  position: absolute;
+  margin-top: 6em;
+  margin-left: 50%;
+  height: 40px;
+  width: 80px;
+  background-color: blue;
+  justify-content: center;
+ align-items: center;
+ display: flex;
+ border-radius: 10px;
+ box-shadow: 0 0 5px #7c0797bb,
+    0 0 2px #aa07db,
+    0 0 3px #911af9;;
+
+}
+ #fro:hover{
+  height: 50px;
+  width: 100px;
+  margin-left: 49%;
+ }
